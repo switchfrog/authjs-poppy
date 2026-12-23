@@ -1,0 +1,74 @@
+{
+  "name": "authjs-poppy",
+  "version": "0.1.0",
+  "description": "Personal Agent Protocol (Poppy) discovery and RFC 9728 metadata for Auth.js, NextAuth.js and Express",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "author": "Switchfrog",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/switchfrog/authjs-poppy.git"
+  },
+  "keywords": [
+    "authjs",
+    "next-auth",
+    "poppy",
+    "personal-agent-protocol",
+    "oauth",
+    "well-known",
+    "rfc9728",
+    "mcp",
+    "nextauth",
+    "express"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown src/index.ts --format esm,cjs --dts --clean",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.spec.ts",
+    "check:package": "npm run build && node scripts/check-package.ts"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.6",
+    "@auth/core": "0.41.3",
+    "@auth/express": "0.12.3",
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "express": "5.3.0",
+    "poppy-conformance": "0.1.0",
+    "publint": "0.3.25",
+    "tsdown": "0.23.11",
+    "typescript": "7.1.2"
+  },
+  "homepage": "https://github.com/switchfrog/authjs-poppy#readme",
+  "bugs": "https://github.com/switchfrog/authjs-poppy/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "poppy-core": "^0.1.0"
+  }
+}

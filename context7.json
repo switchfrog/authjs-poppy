@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "authjs-poppy",
+  "description": "Serve Poppy 1.0 AI agent discovery, RFC 9728 OAuth protected resource metadata, and browser session join routes ahead of Auth.js and NextAuth.js across Next.js, SvelteKit, Express, and Fetch.",
+  "excludeFolders": [".github", "tests", "scripts", "dist"]
+}
