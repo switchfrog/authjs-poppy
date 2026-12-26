@@ -60,7 +60,7 @@
     "express": "5.3.0",
     "poppy-conformance": "0.1.0",
     "publint": "0.3.25",
-    "tsdown": "0.23.11",
+    "tsdown": "0.23.12",
     "typescript": "7.1.2"
   },
   "homepage": "https://github.com/switchfrog/authjs-poppy#readme",
